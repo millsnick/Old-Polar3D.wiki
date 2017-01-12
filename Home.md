@@ -4,4 +4,4 @@ If your printer doesn't look something like the one below, you may want to seek 
 
 [[images/IMG_1323.jpg]]
 
-More help:
+More help: [Polar3D Support Page](https://polar3d.freshdesk.com/support/home)
